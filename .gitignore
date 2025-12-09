@@ -1,0 +1,6 @@
+venv/
+jdk*/
+data/
+__pycache__/
+*.parquet
+.DS_Store
